@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Session | Claude Code headless (`claude -p`), Opus 5.5, Darwin; 09/12/2026 01:16 to 01:30 CST |
+| Session | Claude Code headless (`claude -p`), Opus 5.5, Darwin; 09/12/2026 01:16 to 01:36 CST |
 | Commission | 2272, from PM 12.09.02, «C2272 headless-wp pre-public» |
 | Rows | `plans/10-growth.md` row 15 (portfolio piece 2) |
 | Commits | `0afd4da` (items a and b), `0baf0ab` (axe test timeout), then this report; all on `Grafica-Group/headless-wp` main, pushed |
@@ -42,14 +42,17 @@ Identified before stopping, secrets redacted from every printed command line:
   line are the versions C2254's report pins. cwd and command line alone prove the repository, not the lane.
 
 SIGTERM to 97093, 97079 and 97073: kill exit 0. Three seconds later `ps -o pid= -p 97093,97079,97073` exit 1 (none
-left) and `lsof -iTCP:9400 -sTCP:LISTEN` exit 1 (nothing listening). The two secrets it held were never printed by
-this session; they were per-run values and die with the process.
+left) and `lsof -iTCP:9400 -sTCP:LISTEN` exit 1 (nothing listening). The two secrets it held WERE printed by this
+session: its very first process listing (a `ps | grep` for «playground», to check the premise) wrote both command
+lines in full into the session's persisted tool output under the Claude Code project folder on the Mac; a python3
+count, printing no value, found each secret there twice. The file was left; deleting it is Luis's call. The values
+were per-run and stopped working with the process.
 
 ## (d) gitleaks over all refs
 
 gitleaks 8.30.1. Refs: `main`, `red/planted-type-error`, and their `origin/` copies. `git rev-list --all --count` 8.
 `gitleaks git --redact --log-opts="--all" .` after the push of `0afd4da`: 8 commits scanned, no leaks, exit 0 (read
-unpiped). No `.gitleaks.toml` or `.gitleaksignore` in the repository, so nothing is allow-listed.
+unpiped). Rerun after `cc4f9e8`: 10 commits scanned, `rev-list --all --count` 10, no leaks, exit 0 (unpiped). No `.gitleaks.toml` or `.gitleaksignore` in the repository, so nothing is allow-listed.
 
 Red: a throwaway clone (`git clone --no-local` of the local path, origin the local path, nothing pushed); a
 `ghp_`-shaped decoy built at runtime, committed on a new branch `side/decoy` from `origin/red/planted-type-error`, not
@@ -75,7 +78,9 @@ The commit author address (luis [at] grafica.group on every commit) and his name
 Also from C2270's list and not in this commission: the two `example.com` addresses and README's dated redgreen line
 (now older than this session's run on `0afd4da`'s tree plus the test fix).
 
-Method failure: identifying the Playground, I printed parent 97079's command line cut only at 200 columns; its
+Method failure: my first command, a broad `ps | grep` to check the premise, printed the stale Playground's two
+secrets into the session's saved output, and the first seal of this report said no secret was printed; the reviewer
+caught it, not I. Identifying the Playground, I printed parent 97079's command line cut only at 200 columns; its
 secrets sat past the cut by luck, not by design. I read the first all-refs gitleaks status through a pipe
 (`pipestatus`) against the house rule, then reran it unpiped. My first search for files pinning the C2254 report
 looked for its inner seal figures, not its whole-file figures, and would have missed the gestion pointer. I pushed
@@ -84,4 +89,4 @@ a docs commit without checking the suite's timing margin, so CI went red on a te
 Filed: PARA none - code and report live in the repository headless-wp · Drive none - fictional client · Asana none - the visibility flip is the PM's after Luis's yes · claude.ai none - Claude Code session
 PARA: none — fictional client and portfolio piece; repository hygiene before publication, no client deliverable to file
 
-Deposit bytes above this line: 6236 · sha256 above this line: 119ebe5506d74e7b3ee75d53ac8652dcf6f85ada51af05fa6b477dd38dae504a
+Deposit bytes above this line: 6895 · sha256 above this line: 9adfd38c21ac0f3b846b732c0fb425d5c8c41b3ac188b760b7515964d6803793

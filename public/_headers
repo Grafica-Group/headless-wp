@@ -1,0 +1,4 @@
+# Cloudflare Workers static assets: the preview is noindex for files Next does not serve itself (gestion LA1).
+# Remove these two lines only on Luis's word for an indexable launch, with SITE_INDEXABLE=true.
+/*
+  X-Robots-Tag: noindex, nofollow

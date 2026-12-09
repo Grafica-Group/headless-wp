@@ -1,0 +1,852 @@
+{
+ "generatedAt": "2026-12-09T04:54:12.907Z",
+ "source": "WordPress REST API (wp/v2) exported by scripts/snapshot.mjs",
+ "pages": [
+  {
+   "id": 13,
+   "slug": "home",
+   "title": {
+    "rendered": "Cooked over oak, served like Sunday supper"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Tallowmere started in 2011 as one oven in a rented garage behind a hardware store. Today there are four dining rooms, one fire in each, and the same rule in all of them: if it can be cooked over wood, it is.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Tallowmere started in 2011 as one oven in a rented garage behind a hardware store. Today there are four dining rooms, one fire in each, and the same rule in all of them: if it can be cooked over wood, it is.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "Four kitchens on the Ohio River",
+    "tm_lede": "We cook over oak and hickory, buy from farms a morning's drive away, and set the table like you are family.",
+    "tm_seo_description": "Tallowmere Kitchens runs four wood fire restaurants along the Ohio River valley. See the menu, find a table, plan a private dinner.",
+    "footnotes": ""
+   },
+   "menu_order": 0,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 4,
+    "width": 2560,
+    "height": 1618,
+    "alt": "A dim dining room with dark plaster walls, set tables and light from one tall window",
+    "file": "tallowmere-tavern.jpg"
+   }
+  },
+  {
+   "id": 14,
+   "slug": "about",
+   "title": {
+    "rendered": "Our story"
+   },
+   "content": {
+    "rendered": "\n<h2 class=\"wp-block-heading\">A fire you can taste</h2>\n\n\n<p class=\"wp-block-paragraph\">Every Tallowmere kitchen is built around a hearth. Oak gives the heat, hickory gives the smoke, and a cook stands at it from lunch until the last table leaves. There is no gas line to the grill, on purpose: the fire sets the pace and the menu follows it.</p>\n\n\n<h2 class=\"wp-block-heading\">Close to the farm</h2>\n\n\n<p class=\"wp-block-paragraph\">We buy whole animals and whole harvests from eighteen farms within ninety miles of the river. When a field has a good week, the menu changes that night. When it has a bad one, we cook what came in.</p>\n\n\n<h2 class=\"wp-block-heading\">What we hold ourselves to</h2>\n\n\n<ul class=\"wp-block-list\"><li>A fair wage from the first shift, and tips shared across the kitchen and the floor.</li><li>Nothing from a freezer truck. Stocks, breads and ice cream are made in house every day.</li><li>A table for anyone who walks in: the bar seats are never reserved.</li></ul>\n\n\n<p class=\"wp-block-paragraph\">Tallowmere is a fictional restaurant group made for a web development case study. The people, places and dishes on this site do not exist.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>A fire you can taste Every Tallowmere kitchen is built around a hearth. Oak gives the heat, hickory gives the smoke, and a cook stands at it from lunch until the last table leaves. There is no gas line to the grill, on purpose: the fire sets the pace and the menu follows it. Close [&hellip;]</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "Since 2011",
+    "tm_lede": "One oven, a borrowed truck and a list of farmers who answered the phone. That was the whole plan.",
+    "tm_seo_description": "How Tallowmere Kitchens grew from one garage oven into four wood fire dining rooms along the Ohio River.",
+    "footnotes": ""
+   },
+   "menu_order": 1,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 11,
+    "width": 2065,
+    "height": 2560,
+    "alt": "A brick oven with a live fire inside, seen across a dark kitchen",
+    "file": "tallowmere-oven.jpg"
+   }
+  },
+  {
+   "id": 15,
+   "slug": "menu",
+   "title": {
+    "rendered": "Menu"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Tell your server about any allergy. Most dishes can be made without gluten or dairy, and the kitchen will say plainly when one cannot.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Tell your server about any allergy. Most dishes can be made without gluten or dairy, and the kitchen will say plainly when one cannot.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "Shared at every location",
+    "tm_lede": "One menu across four kitchens, with a few dishes that only one fire cooks. Prices in US dollars.",
+    "tm_seo_description": "The Tallowmere Kitchens menu: small plates, dishes from the hearth, greens, sweets and drinks, with dietary notes.",
+    "footnotes": ""
+   },
+   "menu_order": 2,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 9,
+    "width": 2560,
+    "height": 1707,
+    "alt": "A plate of shaved vegetable salad with herbs and toasted crumbs",
+    "file": "tallowmere-salad.jpg"
+   }
+  },
+  {
+   "id": 16,
+   "slug": "locations",
+   "title": {
+    "rendered": "Locations"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Walk ins are welcome at every bar. For six or more, call the room directly.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Walk ins are welcome at every bar. For six or more, call the room directly.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "Four rooms, one fire each",
+    "tm_lede": "From the Cincinnati riverfront to the hills above Huntington, every Tallowmere is a short walk from the water.",
+    "tm_seo_description": "Find a Tallowmere Kitchens near you: addresses, opening hours and directions for all four restaurants.",
+    "footnotes": ""
+   },
+   "menu_order": 3,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": null
+  },
+  {
+   "id": 17,
+   "slug": "private-events",
+   "title": {
+    "rendered": "Private events"
+   },
+   "content": {
+    "rendered": "\n<h2 class=\"wp-block-heading\">How it works</h2>\n\n\n<ul class=\"wp-block-list\"><li>Tell us the date, the number of guests and the location you prefer.</li><li>Our events lead sends two family style menus within a day.</li><li>A deposit holds the room; the rest is settled on the night.</li></ul>\n\n\n<h2 class=\"wp-block-heading\">What every room has</h2>\n\n\n<p class=\"wp-block-paragraph\">A dedicated server, a screen and a microphone if you want them, and a menu printed with your name at the top. Rooms seat from twelve to sixty depending on the location.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>How it works Tell us the date, the number of guests and the location you prefer. Our events lead sends two family style menus within a day. A deposit holds the room; the rest is settled on the night. What every room has A dedicated server, a screen and a microphone if you want them, [&hellip;]</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "Rehearsal dinners, wakes, birthdays, board meetings",
+    "tm_lede": "Every location has a room with its own door and its own table. Bring twelve people or sixty.",
+    "tm_seo_description": "Book a private dining room at Tallowmere Kitchens for twelve to sixty guests, with family style wood fire menus.",
+    "footnotes": ""
+   },
+   "menu_order": 4,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 6,
+    "width": 2560,
+    "height": 1920,
+    "alt": "A wooden table set with water, a citrus drink and folded napkins in a busy room",
+    "file": "tallowmere-table.jpg"
+   }
+  },
+  {
+   "id": 18,
+   "slug": "contact",
+   "title": {
+    "rendered": "Contact"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">For a table tonight, calling the location is fastest. For anything else, write to us below.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>For a table tonight, calling the location is fastest. For anything else, write to us below.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_eyebrow": "We read every message",
+    "tm_lede": "Questions about a booking, a dish or a job in one of our kitchens. A person answers within one working day.",
+    "tm_seo_description": "Contact Tallowmere Kitchens about reservations, private events, press or careers.",
+    "footnotes": ""
+   },
+   "menu_order": 5,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 5,
+    "width": 2560,
+    "height": 1707,
+    "alt": "Bare filament bulbs hanging over a dining room with a chalkboard menu behind",
+    "file": "tallowmere-bulbs.jpg"
+   }
+  }
+ ],
+ "locations": [
+  {
+   "id": 19,
+   "slug": "cincinnati",
+   "title": {
+    "rendered": "Tallowmere Cincinnati"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">The first dining room we opened after the garage. Forty seats around an open hearth, a long bar facing the river and the original oven, still lit every night.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>The first dining room we opened after the garage. Forty seats around an open hearth, a long bar facing the river and the original oven, still lit every night.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_neighborhood": "Riverfront",
+    "tm_street": "41 Tallow Landing",
+    "tm_city": "Cincinnati",
+    "tm_region": "OH",
+    "tm_postal_code": "45202",
+    "tm_phone": "(513) 555-0141",
+    "tm_email": "cincinnati@tallowmere.example",
+    "tm_hours_json": "[{\"days\":[\"Mo\",\"Tu\",\"We\",\"Th\"],\"opens\":\"16:00\",\"closes\":\"22:00\"},{\"days\":[\"Fr\",\"Sa\"],\"opens\":\"12:00\",\"closes\":\"23:00\"},{\"days\":[\"Su\"],\"opens\":\"11:00\",\"closes\":\"21:00\"}]",
+    "tm_cuisine": "American, wood fired",
+    "tm_price_range": "$$",
+    "tm_seo_description": "Tallowmere Cincinnati: wood fire cooking in Riverfront. Hours, address, private dining for up to 40 guests.",
+    "tm_lat": 39.0968,
+    "tm_lng": -84.5089,
+    "tm_seats_private": 40,
+    "footnotes": ""
+   },
+   "menu_order": 0,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 5,
+    "width": 2560,
+    "height": 1707,
+    "alt": "Bare filament bulbs hanging over a dining room with a chalkboard menu behind",
+    "file": "tallowmere-bulbs.jpg"
+   }
+  },
+  {
+   "id": 20,
+   "slug": "louisville",
+   "title": {
+    "rendered": "Tallowmere Louisville"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Our largest room, in a former meat packing hall. The smoker here runs eighteen hours a day, and the brisket on Sundays sells out before seven.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Our largest room, in a former meat packing hall. The smoker here runs eighteen hours a day, and the brisket on Sundays sells out before seven.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_neighborhood": "Butchertown",
+    "tm_street": "908 Smokehouse Row",
+    "tm_city": "Louisville",
+    "tm_region": "KY",
+    "tm_postal_code": "40206",
+    "tm_phone": "(502) 555-0162",
+    "tm_email": "louisville@tallowmere.example",
+    "tm_hours_json": "[{\"days\":[\"Mo\",\"Tu\",\"We\",\"Th\"],\"opens\":\"16:00\",\"closes\":\"22:00\"},{\"days\":[\"Fr\",\"Sa\"],\"opens\":\"12:00\",\"closes\":\"23:00\"},{\"days\":[\"Su\"],\"opens\":\"11:00\",\"closes\":\"21:00\"}]",
+    "tm_cuisine": "American, wood fired",
+    "tm_price_range": "$$",
+    "tm_seo_description": "Tallowmere Louisville: wood fire cooking in Butchertown. Hours, address, private dining for up to 60 guests.",
+    "tm_lat": 38.2601,
+    "tm_lng": -85.7357,
+    "tm_seats_private": 60,
+    "footnotes": ""
+   },
+   "menu_order": 1,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 6,
+    "width": 2560,
+    "height": 1920,
+    "alt": "A wooden table set with water, a citrus drink and folded napkins in a busy room",
+    "file": "tallowmere-table.jpg"
+   }
+  },
+  {
+   "id": 21,
+   "slug": "madison",
+   "title": {
+    "rendered": "Tallowmere Madison"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">A twelve table room in a river town of brick and iron balconies. The bread for all four kitchens is baked here first thing every morning.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>A twelve table room in a river town of brick and iron balconies. The bread for all four kitchens is baked here first thing every morning.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_neighborhood": "Main Street",
+    "tm_street": "12 Ferryboat Lane",
+    "tm_city": "Madison",
+    "tm_region": "IN",
+    "tm_postal_code": "47250",
+    "tm_phone": "(812) 555-0127",
+    "tm_email": "madison@tallowmere.example",
+    "tm_hours_json": "[{\"days\":[\"We\",\"Th\"],\"opens\":\"17:00\",\"closes\":\"22:00\"},{\"days\":[\"Fr\",\"Sa\"],\"opens\":\"12:00\",\"closes\":\"22:30\"},{\"days\":[\"Su\"],\"opens\":\"11:00\",\"closes\":\"20:00\"}]",
+    "tm_cuisine": "American, wood fired",
+    "tm_price_range": "$$",
+    "tm_seo_description": "Tallowmere Madison: wood fire cooking in Main Street. Hours, address, private dining for up to 12 guests.",
+    "tm_lat": 38.7357,
+    "tm_lng": -85.3797,
+    "tm_seats_private": 12,
+    "footnotes": ""
+   },
+   "menu_order": 2,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 11,
+    "width": 2065,
+    "height": 2560,
+    "alt": "A brick oven with a live fire inside, seen across a dark kitchen",
+    "file": "tallowmere-oven.jpg"
+   }
+  },
+  {
+   "id": 22,
+   "slug": "huntington",
+   "title": {
+    "rendered": "Tallowmere Huntington"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">The newest Tallowmere, in an 1890s tavern with its plaster walls kept as we found them. Expect game, mountain trout and a long list of local ciders.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>The newest Tallowmere, in an 1890s tavern with its plaster walls kept as we found them. Expect game, mountain trout and a long list of local ciders.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_neighborhood": "Old Central City",
+    "tm_street": "300 Lantern Avenue",
+    "tm_city": "Huntington",
+    "tm_region": "WV",
+    "tm_postal_code": "25702",
+    "tm_phone": "(304) 555-0188",
+    "tm_email": "huntington@tallowmere.example",
+    "tm_hours_json": "[{\"days\":[\"We\",\"Th\"],\"opens\":\"17:00\",\"closes\":\"22:00\"},{\"days\":[\"Fr\",\"Sa\"],\"opens\":\"12:00\",\"closes\":\"22:30\"},{\"days\":[\"Su\"],\"opens\":\"11:00\",\"closes\":\"20:00\"}]",
+    "tm_cuisine": "American, wood fired",
+    "tm_price_range": "$$",
+    "tm_seo_description": "Tallowmere Huntington: wood fire cooking in Old Central City. Hours, address, private dining for up to 24 guests.",
+    "tm_lat": 38.4204,
+    "tm_lng": -82.4552,
+    "tm_seats_private": 24,
+    "footnotes": ""
+   },
+   "menu_order": 3,
+   "modified_gmt": "2026-12-09T04:54:05",
+   "tm_image": {
+    "id": 4,
+    "width": 2560,
+    "height": 1618,
+    "alt": "A dim dining room with dark plaster walls, set tables and light from one tall window",
+    "file": "tallowmere-tavern.jpg"
+   }
+  }
+ ],
+ "dishes": [
+  {
+   "id": 23,
+   "slug": "ember-bread",
+   "title": {
+    "rendered": "Ember bread and cultured butter"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">A Madison loaf torn warm from the oven, with butter we culture for three days and flaky river salt.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>A Madison loaf torn warm from the oven, with butter we culture for three days and flaky river salt.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 7,
+    "tm_dietary": "vegetarian",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 0,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "small-plates",
+    "name": "Small plates",
+    "order": 1
+   }
+  },
+  {
+   "id": 24,
+   "slug": "smoked-trout-dip",
+   "title": {
+    "rendered": "Smoked trout dip"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Hickory smoked trout whipped with crème fraîche and dill, served with pickled shallot and seeded crackers.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Hickory smoked trout whipped with crème fraîche and dill, served with pickled shallot and seeded crackers.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 13,
+    "tm_dietary": "gluten-free",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 1,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "small-plates",
+    "name": "Small plates",
+    "order": 1
+   }
+  },
+  {
+   "id": 25,
+   "slug": "charred-carrots",
+   "title": {
+    "rendered": "Charred heirloom carrots"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Carrots roasted in the coals until sweet, with blood orange, toasted hazelnut and carrot top salsa verde.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Carrots roasted in the coals until sweet, with blood orange, toasted hazelnut and carrot top salsa verde.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 12,
+    "tm_dietary": "vegetarian, gluten-free",
+    "tm_featured": true,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 2,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": {
+    "id": 12,
+    "width": 2560,
+    "height": 1710,
+    "alt": "Roasted heirloom carrots with citrus and herbs on a white plate",
+    "file": "tallowmere-carrots.jpg"
+   },
+   "tm_section": {
+    "slug": "small-plates",
+    "name": "Small plates",
+    "order": 1
+   }
+  },
+  {
+   "id": 26,
+   "slug": "pimento-fritters",
+   "title": {
+    "rendered": "Pimento cheese fritters"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Sharp cheddar and roasted pepper, fried crisp, with a pepper jelly made from last summer&#8217;s crop.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Sharp cheddar and roasted pepper, fried crisp, with a pepper jelly made from last summer&#8217;s crop.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 11,
+    "tm_dietary": "vegetarian",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 3,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "small-plates",
+    "name": "Small plates",
+    "order": 1
+   }
+  },
+  {
+   "id": 27,
+   "slug": "hearth-chicken",
+   "title": {
+    "rendered": "Half chicken over oak"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Brined for a day, roasted on cast iron over oak, finished with schmaltz potatoes and charred lemon.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Brined for a day, roasted on cast iron over oak, finished with schmaltz potatoes and charred lemon.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 26,
+    "tm_dietary": "gluten-free",
+    "tm_featured": true,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 4,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": {
+    "id": 10,
+    "width": 2400,
+    "height": 1600,
+    "alt": "Pieces of wood roasted chicken on a cast iron platter",
+    "file": "tallowmere-chicken.jpg"
+   },
+   "tm_section": {
+    "slug": "hearth",
+    "name": "From the hearth",
+    "order": 2
+   }
+  },
+  {
+   "id": 28,
+   "slug": "double-smash",
+   "title": {
+    "rendered": "The double smash"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Two griddled patties of farm beef, aged cheddar, house pickles and onion on a potato bun, with crinkle fries.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Two griddled patties of farm beef, aged cheddar, house pickles and onion on a potato bun, with crinkle fries.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 19,
+    "tm_dietary": "",
+    "tm_featured": true,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 5,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": {
+    "id": 7,
+    "width": 2560,
+    "height": 1707,
+    "alt": "A double cheeseburger with crinkle cut fries on a tray",
+    "file": "tallowmere-burger.jpg"
+   },
+   "tm_section": {
+    "slug": "hearth",
+    "name": "From the hearth",
+    "order": 2
+   }
+  },
+  {
+   "id": 29,
+   "slug": "sunday-brisket",
+   "title": {
+    "rendered": "Sunday brisket"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Eighteen hours in the Louisville smoker. Served with burnt end beans and white bread, Sundays only, until it is gone.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Eighteen hours in the Louisville smoker. Served with burnt end beans and white bread, Sundays only, until it is gone.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 31,
+    "tm_dietary": "gluten-free",
+    "tm_featured": false,
+    "tm_locations": "louisville",
+    "footnotes": ""
+   },
+   "menu_order": 6,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "hearth",
+    "name": "From the hearth",
+    "order": 2
+   }
+  },
+  {
+   "id": 30,
+   "slug": "mountain-trout",
+   "title": {
+    "rendered": "Mountain trout on the plank"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Whole West Virginia trout roasted on a cedar plank with brown butter, ramps in season and grilled bread.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Whole West Virginia trout roasted on a cedar plank with brown butter, ramps in season and grilled bread.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 28,
+    "tm_dietary": "gluten-free",
+    "tm_featured": false,
+    "tm_locations": "huntington",
+    "footnotes": ""
+   },
+   "menu_order": 7,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "hearth",
+    "name": "From the hearth",
+    "order": 2
+   }
+  },
+  {
+   "id": 31,
+   "slug": "hearth-mushrooms",
+   "title": {
+    "rendered": "Hen of the woods"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Whole clusters seared on the plancha, with smoked onion soubise and charred spring onions.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Whole clusters seared on the plancha, with smoked onion soubise and charred spring onions.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 22,
+    "tm_dietary": "vegan, gluten-free",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 8,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "hearth",
+    "name": "From the hearth",
+    "order": 2
+   }
+  },
+  {
+   "id": 32,
+   "slug": "farm-bowl",
+   "title": {
+    "rendered": "Farm bowl"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Warm farro, little gem, shaved radish, avocado and a soft egg, dressed with sorghum vinaigrette.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Warm farro, little gem, shaved radish, avocado and a soft egg, dressed with sorghum vinaigrette.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 17,
+    "tm_dietary": "vegetarian",
+    "tm_featured": true,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 9,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": {
+    "id": 8,
+    "width": 2560,
+    "height": 1742,
+    "alt": "A grain bowl with greens, radish, avocado and soft egg on a weathered board",
+    "file": "tallowmere-bowl.jpg"
+   },
+   "tm_section": {
+    "slug": "greens",
+    "name": "Greens and grains",
+    "order": 3
+   }
+  },
+  {
+   "id": 33,
+   "slug": "shaved-salad",
+   "title": {
+    "rendered": "Shaved vegetable salad"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Whatever came in that morning, shaved thin, with herbs, lemon and toasted seeds.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Whatever came in that morning, shaved thin, with herbs, lemon and toasted seeds.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 14,
+    "tm_dietary": "vegan, gluten-free",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 10,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "greens",
+    "name": "Greens and grains",
+    "order": 3
+   }
+  },
+  {
+   "id": 34,
+   "slug": "skillet-cornbread",
+   "title": {
+    "rendered": "Skillet cornbread"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Stone ground cornmeal baked in a cast iron pan, with honey butter.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Stone ground cornmeal baked in a cast iron pan, with honey butter.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 9,
+    "tm_dietary": "vegetarian",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 11,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "greens",
+    "name": "Greens and grains",
+    "order": 3
+   }
+  },
+  {
+   "id": 35,
+   "slug": "sorghum-pie",
+   "title": {
+    "rendered": "Sorghum pie"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">A chess pie sweetened with Kentucky sorghum, with whipped buttermilk cream.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>A chess pie sweetened with Kentucky sorghum, with whipped buttermilk cream.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 10,
+    "tm_dietary": "vegetarian",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 12,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "sweets",
+    "name": "Sweets",
+    "order": 4
+   }
+  },
+  {
+   "id": 36,
+   "slug": "fire-sundae",
+   "title": {
+    "rendered": "Fire roasted peach sundae"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Peaches blistered in the oven over vanilla custard ice cream and bourbon caramel.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Peaches blistered in the oven over vanilla custard ice cream and bourbon caramel.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 11,
+    "tm_dietary": "vegetarian, gluten-free",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 13,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "sweets",
+    "name": "Sweets",
+    "order": 4
+   }
+  },
+  {
+   "id": 37,
+   "slug": "river-sour",
+   "title": {
+    "rendered": "River sour"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Kentucky bourbon, lemon, smoked maple and egg white free foam.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Kentucky bourbon, lemon, smoked maple and egg white free foam.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 13,
+    "tm_dietary": "vegan",
+    "tm_featured": false,
+    "tm_locations": "",
+    "footnotes": ""
+   },
+   "menu_order": 14,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "drinks",
+    "name": "To drink",
+    "order": 5
+   }
+  },
+  {
+   "id": 38,
+   "slug": "cider-flight",
+   "title": {
+    "rendered": "Local cider flight"
+   },
+   "content": {
+    "rendered": "\n<p class=\"wp-block-paragraph\">Four pours from orchards within an hour of Huntington.</p>\n\n",
+    "protected": false
+   },
+   "excerpt": {
+    "rendered": "<p>Four pours from orchards within an hour of Huntington.</p>\n",
+    "protected": false
+   },
+   "meta": {
+    "tm_price": 15,
+    "tm_dietary": "vegan, gluten-free",
+    "tm_featured": false,
+    "tm_locations": "huntington",
+    "footnotes": ""
+   },
+   "menu_order": 15,
+   "modified_gmt": "2026-12-09T04:54:06",
+   "tm_image": null,
+   "tm_section": {
+    "slug": "drinks",
+    "name": "To drink",
+    "order": 5
+   }
+  }
+ ]
+}

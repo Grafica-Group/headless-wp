@@ -1,0 +1,102 @@
+name: ci
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: '24'
+  CI: 'true'
+
+jobs:
+  quality:
+    name: types, lint, unit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '${{ env.NODE_VERSION }}', cache: npm }
+      - run: npm ci
+      - run: npx next typegen
+      - name: TypeScript (strict)
+        run: npm run typecheck
+      - run: npm run lint
+      - run: npm run test:unit
+
+  snapshot:
+    name: build and e2e (snapshot, as deployed)
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '${{ env.NODE_VERSION }}', cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - name: Start the front end
+        run: |
+          npx next start -p 3000 > next.log 2>&1 &
+          npx --yes wait-on@8 -t 60000 http://127.0.0.1:3000/
+      - run: npx playwright test --grep-invert @live
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: snapshot-report
+          path: |
+            playwright-report
+            next.log
+
+  live:
+    name: WordPress + ISR webhook + previews (live)
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      WP_URL: http://127.0.0.1:9400
+      FRONTEND_URL: http://127.0.0.1:3000
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '${{ env.NODE_VERSION }}', cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Secrets for this run only (never stored)
+        run: |
+          for name in TALLOWMERE_REVALIDATE_SECRET TALLOWMERE_PREVIEW_SECRET; do
+            value=$(openssl rand -hex 32)
+            echo "::add-mask::$value"
+            echo "$name=$value" >> "$GITHUB_ENV"
+          done
+      - name: Start WordPress (Playground, PHP 8.3, SQLite)
+        run: |
+          node scripts/wp-up.mjs > wp.log 2>&1 &
+          npx --yes wait-on@8 -t 240000 http://127.0.0.1:9400/wp-json/wp/v2/locations
+      - name: The export still matches the CMS
+        run: |
+          node scripts/snapshot.mjs
+          node -e "const s=require('./content/snapshot.json');console.log(s.pages.length,'pages',s.locations.length,'locations',s.dishes.length,'dishes')"
+      - run: npm run build
+      - name: Start the front end
+        run: |
+          npx next start -p 3000 > next.log 2>&1 &
+          npx --yes wait-on@8 -t 60000 http://127.0.0.1:3000/
+      - run: npx playwright test
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-report
+          path: |
+            playwright-report
+            wp.log
+            next.log

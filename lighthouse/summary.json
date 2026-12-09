@@ -1,0 +1,37 @@
+{
+ "measured": "2026-12-08, Lighthouse 13.7.0, mobile preset, simulated throttling, Chrome for Testing (Playwright chromium-1255), against https://tallowmere-headless.luis-gallego.workers.dev (version 80dbf91f)",
+ "pages": {
+  "/": {
+   "performance": 98,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 69,
+   "LCP": "2.3\u00a0s",
+   "CLS": "0",
+   "TBT": "10\u00a0ms"
+  },
+  "/locations/louisville": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 69,
+   "LCP": "1.4\u00a0s",
+   "CLS": "0",
+   "TBT": "10\u00a0ms"
+  },
+  "/menu": {
+   "performance": 100,
+   "accessibility": 100,
+   "best-practices": 100,
+   "seo": 69,
+   "LCP": "1.4\u00a0s",
+   "CLS": "0",
+   "TBT": "20\u00a0ms"
+  }
+ },
+ "control": {
+  "what": "same home page, CPU slowed 20x: shows the performance reading can fall under 95",
+  "performance": 75
+ },
+ "seo_note": "SEO 69 on every page: the only failing audit is is-crawlable, because the preview is noindex on purpose (gestion LA1)."
+}

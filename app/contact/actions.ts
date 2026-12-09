@@ -22,7 +22,7 @@ export async function submitContact(_prev: ContactState, form: FormData): Promis
 
   const errors: ContactState['errors'] = {};
   if (values.name.length < 2) errors.name = 'Tell us your name.';
-  if (!EMAIL.test(values.email)) errors.email = 'Use an address like name@example.com.';
+  if (!EMAIL.test(values.email)) errors.email = 'Use an address like name@mail.example.';
   if (!TOPICS.includes(values.topic)) errors.topic = 'Choose what your message is about.';
   if (values.message.length < 10) errors.message = 'Write a little more, at least ten characters.';
   if (values.message.length > 4000) errors.message = 'Keep it under 4,000 characters.';

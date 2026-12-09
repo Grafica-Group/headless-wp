@@ -90,7 +90,7 @@ test('the contact form explains each error without red, and confirms honestly', 
   const [r, g, b] = color.match(/\d+/g)!.map(Number) as [number, number, number];
   expect(r - Math.max(g, b), `error text is red-ish: ${color}`).toBeLessThan(60);
   await page.getByLabel('Your name').fill('Dana Test');
-  await page.getByLabel('E-mail address').fill('dana@example.com');
+  await page.getByLabel('E-mail address').fill('dana@mail.example');
   await page.getByLabel('What is it about?').selectOption('Reservation');
   await page.getByLabel('Message').fill('A table for four on Friday, please.');
   await page.getByRole('button', { name: 'Send message' }).click();

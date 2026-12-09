@@ -96,7 +96,7 @@ test('@live editor preview: a signed link shows the unpublished draft, a wrong o
     await page.goto(`/api/preview?id=${draft.id}&type=page&token=${token}`);
     await expect(page).toHaveURL(new RegExp(`/preview/page/${draft.id}\\?token=`));
     await expect(page.locator('h1')).toHaveText('Winter tasting menu');
-    await expect(page.getByRole('status')).toContainText('unpublished changes');
+    await expect(page.getByRole('main').getByRole('status')).toContainText('unpublished changes');
     await expect(page.locator('meta[name="robots"]').first()).toHaveAttribute('content', /noindex/);
 
     // Red: with the draft cookie set, another post's preview without its own token stays closed.

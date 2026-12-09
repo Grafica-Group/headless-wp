@@ -82,7 +82,8 @@ test('search finds by dish, tag and city, and says so when nothing matches', asy
 test('the contact form explains each error without red, and confirms honestly', async ({ page }) => {
   await page.goto('/contact');
   await page.getByRole('button', { name: 'Send message' }).click();
-  await expect(page.getByRole('alert')).toBeVisible();
+  // Scoped to main: Next.js mounts its own role=alert route announcer on body, outside main (C2270).
+  await expect(page.getByRole('main').getByRole('alert')).toBeVisible();
   const err = page.locator('#email-error');
   await expect(err).toBeVisible();
   const color = await err.evaluate((el) => getComputedStyle(el).color);
@@ -93,5 +94,5 @@ test('the contact form explains each error without red, and confirms honestly', 
   await page.getByLabel('What is it about?').selectOption('Reservation');
   await page.getByLabel('Message').fill('A table for four on Friday, please.');
   await page.getByRole('button', { name: 'Send message' }).click();
-  await expect(page.getByRole('status')).toContainText('was not sent');
+  await expect(page.getByRole('main').getByRole('status')).toContainText('was not sent');
 });

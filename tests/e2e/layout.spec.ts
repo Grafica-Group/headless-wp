@@ -61,6 +61,8 @@ for (const width of WIDTHS) {
 }
 
 test('WCAG 2.2 AA: axe finds no violation on any page, at desktop and phone width', async ({ page }) => {
+  // 24 page loads with an axe pass each: 18 to 34 s on CI over 8 runs, three past the 30 s default (C2272).
+  test.setTimeout(90_000);
   const found: string[] = [];
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 900 });

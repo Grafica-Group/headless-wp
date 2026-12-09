@@ -1,6 +1,6 @@
 # headless-wp: Tallowmere Kitchens (fictional client), headless WordPress + Next.js
 
-Portfolio piece 2 of Grafica's full stack set (Commission 2254, plan row 15 in gestion). Private repository.
+Portfolio piece 2 of Grafica's full stack set (Commission 2254, plan row 15 in gestion).
 
 - **Read first:** README.md (architecture, trade-offs, how each check is known to work).
 - **Fictional on purpose.** No real brand, person, address or e-mail: phones stay in 555-0100..0199, e-mail on `.example`.

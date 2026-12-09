@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Session | Claude Code, Opus 5.5, Darwin, `$HOME` /Users/luisgallego; 08/12/2026 22:28 to 23:35 CST |
+| Session | Claude Code, Opus 5.5, Darwin, working directory `.` (the repository root); 08/12/2026 22:28 to 23:35 CST |
 | Commission | 2254, from PM 12.08.08, «C2254 Portfolio headless WordPress» |
 | Rows | `plans/10-growth.md` row 15 (portfolio piece 2) |
 | Repository | `Grafica-Group/headless-wp`, private, created by this session (delegated) |
@@ -84,4 +84,4 @@ is fixed by running 1 worker, but its cause is inferred, not proven.
 
 Filed: PARA none - code and report live in the repository `headless-wp`, no client file · Drive none - fictional client, nothing to share · Asana none - no act left outside a session, the two deletions above are optional · claude.ai none - Claude Code session, no claude.ai project
 PARA: none — fictional client and portfolio piece; no client deliverable to file
-Deposit bytes above this line: 7190 · sha256 above this line: f968e19d6d2546608f64400b32f03d982175c5fab9dca3189eeb283123cc7ff7
+Deposit bytes above this line: 7207 · sha256 above this line: 9ea937b3844e52365748a8b413614100bc95f58f7c512d02d6024dfc7653ec70

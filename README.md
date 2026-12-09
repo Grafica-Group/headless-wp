@@ -153,7 +153,7 @@ SITE_URL=https://tallowmere-headless.luis-gallego.workers.dev npm run cf:build &
 
 `scripts/redgreen.sh` (about 4 minutes; it edits tracked files in place and restores them on exit, Ctrl-C included)
 plants one fault per check below and requires that check, by its test name, to fail; then it requires the clean
-tree to pass. Last run 08/12/2026 on commit `82386bf`: 7 plants, 7 caught, clean suite green.
+tree to pass. Last run 09/12/2026 on commit `6d3da08`: 7 plants, 7 caught, clean suite green.
 
 | Check | Where | Its plant in redgreen.sh |
 |---|---|---|

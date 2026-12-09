@@ -120,7 +120,7 @@ Choices made here, and what was ruled out:
 
 ## Run it
 
-Needs Node 22 or later (CI uses 24; built on 26). No Docker: WordPress runs in WebAssembly.
+Needs Node 22 or later (CI uses 24). No Docker: WordPress runs in WebAssembly.
 
 ```sh
 npm ci
@@ -153,7 +153,7 @@ SITE_URL=https://tallowmere-headless.luis-gallego.workers.dev npm run cf:build &
 
 `scripts/redgreen.sh` (about 4 minutes; it edits tracked files in place and restores them on exit, Ctrl-C included)
 plants one fault per check below and requires that check, by its test name, to fail; then it requires the clean
-tree to pass. Last run 08/12/2026 on the tree of the second commit (after the README critic): 7 plants, 7 caught, clean suite green.
+tree to pass. Last run 08/12/2026 on commit `82386bf`: 7 plants, 7 caught, clean suite green.
 
 | Check | Where | Its plant in redgreen.sh |
 |---|---|---|
@@ -183,6 +183,11 @@ focus held inside, Escape), the floating calls to action (hidden until the hero 
 bar behind them), pictures served at twice their shown size, reduced motion, structured data, the sitemap's dates,
 search, and the contact form's errors (not red, each explained).
 
+## Design review
+
+Luis's Design Reviewer Checklist, every item marked with its evidence: `docs/design-review.md` (94 items:
+74 pass, 2 partial, 18 not applicable, 0 fail).
+
 ## Layout
 
 ```
@@ -199,7 +204,7 @@ tests/unit, tests/e2e
 
 - The contact form validates and confirms but sends nothing: a fictional client has no mailbox.
 - CI runs the build and the e2e suite on Node (`next start`). The Workers bundle (`npm run cf:build`) was checked by
-  running the same e2e suite against the deployed preview (37 passed, 08/12/2026), but not in CI, and revalidation
+  running the same e2e suite against the deployed preview (37 passed, 08/12/2026, `docs/deployed-run.md`), but not in CI, and revalidation
   on Workers (which needs the KV or R2 cache and a tag cache) is not exercised anywhere in this repository.
 - Changing a picture's alt text in the media library sends no webhook; it shows within the hour or on the next
   publish of a post that uses it.

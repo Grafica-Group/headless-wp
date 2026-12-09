@@ -1,5 +1,5 @@
 {
- "measured": "2026-12-08, Lighthouse 13.7.0, mobile preset, simulated throttling, Chrome for Testing (Playwright chromium-1255), against https://tallowmere-headless.luis-gallego.workers.dev (version 80dbf91f)",
+ "measured": "2026-12-08, Lighthouse 13.7.0, mobile preset, simulated throttling, Chrome for Testing (Playwright chromium-1255), against https://tallowmere-headless.luis-gallego.workers.dev (version 80dbf91f, the build before the preview fix; the pages read are unchanged by it)",
  "pages": {
   "/": {
    "performance": 98,

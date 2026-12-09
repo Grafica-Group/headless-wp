@@ -33,7 +33,7 @@ jobs:
       - run: npm run test:unit
 
   snapshot:
-    name: build and e2e (snapshot, as deployed)
+    name: build and e2e (snapshot, on Node)
     needs: quality
     runs-on: ubuntu-latest
     timeout-minutes: 20

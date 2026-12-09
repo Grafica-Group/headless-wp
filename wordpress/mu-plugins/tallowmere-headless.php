@@ -224,6 +224,22 @@ add_action('transition_post_status', function ($new, $old, $post) {
     }
 }, 10, 3);
 
+/* A menu section renamed, reordered, added or removed changes the menu page: send the menu's tags. */
+function tallowmere_send_tags(array $tags, string $event, string $what): void {
+    if (!defined('TALLOWMERE_FRONTEND_URL') || !defined('TALLOWMERE_REVALIDATE_SECRET')) return;
+    if (get_option('tallowmere_webhook_paused')) return;
+    $body = wp_json_encode(['event' => $event, 'type' => $what, 'tags' => $tags, 'sent' => time()]);
+    $res  = wp_remote_post(TALLOWMERE_FRONTEND_URL . '/api/revalidate', [
+        'headers' => ['content-type' => 'application/json', 'x-tallowmere-signature' => 'sha256=' . hash_hmac('sha256', $body, (string) TALLOWMERE_REVALIDATE_SECRET)],
+        'body'    => $body,
+        'timeout' => 5,
+    ]);
+    update_option('tallowmere_last_webhook', ['at' => gmdate('c'), 'post' => 0, 'event' => $event, 'status' => is_wp_error($res) ? $res->get_error_message() : wp_remote_retrieve_response_code($res)], false);
+}
+foreach (['created_menu_section', 'edited_menu_section', 'delete_menu_section'] as $hook) {
+    add_action($hook, fn () => tallowmere_send_tags(['wp', 'menu', 'home', 'search'], $hook, 'menu_section'));
+}
+
 add_action('init', function () {
     register_setting('general', 'tallowmere_webhook_paused', [
         'type' => 'boolean', 'default' => false, 'show_in_rest' => true,

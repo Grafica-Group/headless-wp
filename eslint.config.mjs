@@ -4,7 +4,7 @@ import nextTs from 'eslint-config-next/typescript';
 const config = [
   ...next,
   ...nextTs,
-  { ignores: ['.next/**', '.open-next/**', '.wrangler/**', 'node_modules/**', 'public/**', 'wordpress/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**'] },
+  { ignores: ['.tmp/**', 'lighthouse/**', '.next/**', '.open-next/**', '.wrangler/**', 'node_modules/**', 'public/**', 'wordpress/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**'] },
 ];
 
 export default config;

@@ -20,13 +20,19 @@ export const contentSource: 'live' | 'snapshot' = wpUrl ? 'live' : 'snapshot';
 
 const snapshot = snapshotJson as unknown as RawSnapshot;
 
+/** Every page of a WordPress list: it caps per_page at 100 and says how many pages there are in a header. */
 async function wp(path: string, tags: string[]): Promise<unknown[]> {
-  const url = `${wpUrl}/wp-json/wp/v2/${path}`;
-  const res = await fetch(url, { next: { tags, revalidate: REVALIDATE_SECONDS } });
-  if (!res.ok) throw new Error(`WordPress ${res.status} on ${path}`);
-  const data: unknown = await res.json();
-  if (!Array.isArray(data)) throw new Error(`WordPress returned a non-list on ${path}`);
-  return data;
+  const out: unknown[] = [];
+  for (let page = 1, pages = 1; page <= pages && page <= 50; page++) {
+    const url = `${wpUrl}/wp-json/wp/v2/${path}${path.includes('?') ? '&' : '?'}page=${page}`;
+    const res = await fetch(url, { next: { tags, revalidate: REVALIDATE_SECONDS } });
+    if (!res.ok) throw new Error(`WordPress ${res.status} on ${path} page ${page}`);
+    const data: unknown = await res.json();
+    if (!Array.isArray(data)) throw new Error(`WordPress returned a non-list on ${path}`);
+    out.push(...data);
+    pages = Number(res.headers.get('x-wp-totalpages') ?? '1') || 1;
+  }
+  return out;
 }
 
 const LIST = 'per_page=100&orderby=menu_order&order=asc&status=publish';

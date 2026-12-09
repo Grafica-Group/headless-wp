@@ -18,5 +18,6 @@ export async function GET(request: Request) {
     return new Response('Invalid preview link.', { status: 401 });
   }
   (await draftMode()).enable();
-  redirect(`/preview/${type}/${id}`);
+  // The token rides along: the preview page checks it again, so the draft cookie alone opens no other post.
+  redirect(`/preview/${type}/${id}?token=${url.searchParams.get('token')}`);
 }

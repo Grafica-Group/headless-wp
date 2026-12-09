@@ -94,10 +94,17 @@ test('@live editor preview: a signed link shows the unpublished draft, a wrong o
 
     // Green: the editor's link.
     await page.goto(`/api/preview?id=${draft.id}&type=page&token=${token}`);
-    await expect(page).toHaveURL(new RegExp(`/preview/page/${draft.id}$`));
+    await expect(page).toHaveURL(new RegExp(`/preview/page/${draft.id}\\?token=`));
     await expect(page.locator('h1')).toHaveText('Winter tasting menu');
     await expect(page.getByRole('status')).toContainText('unpublished changes');
     await expect(page.locator('meta[name="robots"]').first()).toHaveAttribute('content', /noindex/);
+
+    // Red: with the draft cookie set, another post's preview without its own token stays closed.
+    const home = (await api('GET', 'wp/v2/pages?slug=home')) as { id: number }[];
+    const other = await page.goto(`/preview/page/${home[0]!.id}`);
+    expect(other?.status()).toBe(404);
+    const forged = await page.goto(`/preview/page/${home[0]!.id}?token=${token}`);
+    expect(forged?.status()).toBe(404);
 
     // The draft never reaches the public site.
     expect((await request.get('/search?q=winter')).ok()).toBe(true);

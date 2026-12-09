@@ -11,10 +11,16 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const wp = (process.env.WP_URL ?? 'http://127.0.0.1:9400').replace(/\/$/, '');
 const LIST = 'per_page=100&orderby=menu_order&order=asc&status=publish';
 
+// Every page of a list: WordPress caps per_page at 100 and gives the page count in X-WP-TotalPages.
 async function get(p) {
-  const res = await fetch(`${wp}/wp-json/wp/v2/${p}`);
-  if (!res.ok) throw new Error(`${res.status} on ${p}`);
-  return res.json();
+  const out = [];
+  for (let page = 1, pages = 1; page <= pages; page++) {
+    const res = await fetch(`${wp}/wp-json/wp/v2/${p}&page=${page}`);
+    if (!res.ok) throw new Error(`${res.status} on ${p} page ${page}`);
+    out.push(...(await res.json()));
+    pages = Number(res.headers.get('x-wp-totalpages') ?? '1') || 1;
+  }
+  return out;
 }
 
 // Only the fields the front end reads; the rest of the REST payload (links, guid, author) stays out of git.

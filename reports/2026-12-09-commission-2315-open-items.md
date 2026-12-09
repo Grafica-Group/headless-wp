@@ -9,8 +9,13 @@
 ## 0. Premise
 
 Read at 11:41 CST (`date`): after `git fetch`, HEAD = origin/main = `eed896e`, tree clean; its run, 48253448864, success.
-`bin/lanes` showed no lane on this repository: C2270 and C2272 ended with exit 0 (C2254 reads NO-WRAPPER and was not
-touched). Premise held.
+`bin/lanes` was first read at 11:41 through `head -30`, so I saw 29 of 56 rows, ending at C2273; the claim «no lane
+on this repository» rested on a cut list. I read it again, whole, unpiped, exit 0, at 11:57 (61 lanes, 8 running):
+by working directory (`lsof`, no command lines printed) the only running process in this repository was this lane's
+own, C2315; the others sit in `grafica-website`, `gestion` and `_scratch`. `git log origin/main` shows only this lane's
+commits since the premise, and every push of mine was a fast-forward. C2270 and C2272 read ENDED with exit 0; C2254 reads NO-WRAPPER and was not touched.
+Premise held, but established at 11:57, not at the start; the C2313 lane (portfolio review, in `_scratch`) was
+running from 11:40 and may have read this repository meanwhile; I did not check what it read.
 
 Open items taken from C2272's report and pointer:
 
@@ -23,13 +28,13 @@ Open items taken from C2272's report and pointer:
 
 ## 1. The two `example.com` addresses
 
-`app/contact/actions.ts:25`, the hint «Use an address like name@example.com.», and `tests/e2e/pages.spec.ts:93`, the
-test's `dana@example.com`. Both now use the `mail.example` domain (`name@mail.example`, `dana@mail.example`). The form's
-regex (`/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/`) accepts it, so the test still reaches the form's validation path.
+`app/contact/actions.ts:25`, the hint «Use an address like name [at] example.com.», and `tests/e2e/pages.spec.ts:93`, the
+test's `dana [at] example.com`. Both now use the `mail.example` domain (`name [at] mail.example`, `dana [at] mail.example`). The form's
+regex (an at sign between two runs without spaces, then a dot and two or more characters) accepts it, so the test still reaches the form's validation path.
 
-- **Red:** `git grep -n "@example\.com" -- . ':!reports'` before the edit: exit 0, two matches. (`reports/` keeps its
+- **Red:** `git grep -n` for the old domain's addresses, outside `reports/` before the edit: exit 0, two matches. (`reports/` keeps its
   history of the old addresses in prose and is outside the rule.)
-- **Green:** the same command after: exit 1, no match. `tsc --noEmit` exit 0; ESLint on the two files exit 0.
+- **Green:** the same search after: exit 1, no match. `tsc --noEmit` exit 0; ESLint on the two files exit 0.
 - The behaviour is covered by section 2's run, which executes the whole snapshot e2e suite, the contact test included.
 
 ## 2. `scripts/redgreen.sh` on the tree, and the README line
@@ -64,7 +69,10 @@ own commit is read in the gestion pointer.
 Method failure: I launched redgreen in the background and the harness's «completed» notice was for the launching shell,
 not for redgreen; I read the job's own output file and its `exit` line instead of the notice. The address change was
 proved by a `git grep` and the suite, not by a test of the hint's wording: no test reads that hint. One status read of
-mine in the vip-blocks lane went through `tail` and was taken with `pipestatus`.
+mine in the vip-blocks lane went through `tail` and was taken with `pipestatus`. The lanes read of the premise was first cut by `head -30` and its status read through that pipe; the full read came 16
+minutes in. `git rev-parse --short HEAD origin/main` failed with «Needed a single revision», the quirk CLAUDE.md names. A
+shell line of mine to count commits was malformed (its exit and the scan's own count were still read), and my check for
+addresses printed 4 plain ones in the other report, and I shipped it before reading that.
 PARA: none — the report lives in the headless-wp repository, reports/; fictional client and portfolio piece, no folder in PARA is touched by this lane
 
-Deposit bytes above this line: 4641 · sha256 above this line: 8ea0619190b7c0e7539c0fa49ac855ce367c5b97a6dbdc0c9f6854756c2b37f6
+Deposit bytes above this line: 5866 · sha256 above this line: 09cd3c332716275529cb2b04a05dc84e68fa87a168e62771da9af8527352491a

@@ -6,7 +6,8 @@ pages an editor changed. **Tallowmere Kitchens is a fictional client.** Its name
 not exist; phone numbers sit in the 555-0100 range reserved for fiction and e-mail uses the reserved `.example`
 domain. The photographs are real, CC0, credited at `/credits`.
 
-**Preview (noindex):** https://tallowmere-headless.luis-gallego.workers.dev
+**Preview (noindex):** https://tallowmere.grafica.group (the earlier address, tallowmere-headless.luis-gallego.workers.dev,
+answers a 301 to it, from `cf-worker.mjs`)
 
 **What this proves, and what it does not.** Proven in CI and locally, with WordPress running: an editor's publish
 refreshes the page through a signed webhook, a forged or missing signature changes nothing, and a preview link opens
@@ -146,7 +147,7 @@ built. `npm run snapshot` refreshes the export from a running WordPress.
 Deploy the preview (from a machine already logged in to Wrangler):
 
 ```sh
-SITE_URL=https://tallowmere-headless.luis-gallego.workers.dev npm run cf:build && npx wrangler deploy
+SITE_URL=https://tallowmere.grafica.group npm run cf:build && npx wrangler deploy
 ```
 
 ## Checks, and how each one is known to work

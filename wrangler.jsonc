@@ -1,11 +1,14 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Public preview of the Tallowmere Kitchens case study: noindex (X-Robots-Tag and meta), fictional client.
+  // Served at tallowmere.grafica.group (Commission 2391); the old workers.dev address answers a 301 to it, from
+  // cf-worker.mjs, which is why every request runs the Worker first.
   "name": "tallowmere-headless",
-  "main": ".open-next/worker.js",
+  "main": "cf-worker.mjs",
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
-  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS", "run_worker_first": true, "html_handling": "none", "not_found_handling": "none" },
+  "routes": [{ "pattern": "tallowmere.grafica.group", "custom_domain": true }],
   "workers_dev": true,
   "preview_urls": false
 }
